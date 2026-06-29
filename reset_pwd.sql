@@ -1,0 +1,1 @@
+ALTER USER amz PASSWORD 'amz2026!';
